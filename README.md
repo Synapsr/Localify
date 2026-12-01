@@ -21,7 +21,7 @@ listens on. You stop remembering ports, and OAuth callbacks, cookies, CORS origi
 webhooks get a fixed HTTPS address. Coding agents use the same URLs through Localify's
 MCP server.
 
-It ships as a command line tool for macOS and Linux and a desktop app for macOS.
+It ships as a command line tool for macOS and Linux and a desktop app for macOS on Apple Silicon.
 Everything that runs on your machine is free, with no limit on projects or domains.
 
 ## A quick look
@@ -45,8 +45,9 @@ checkout.
 **macOS app.** Download it from [localify.dev](https://localify.dev), or take the DMG
 directly: <https://downloads.localify.dev/latest/localify.dmg>. On first launch it asks
 for your administrator password once, then sets up DNS, the certificate authority, the
-background service and the `localify` command. Updates install by themselves while the
-app is closed; see [Updates](docs/README.md#updates).
+background service and the `localify` command. On new installs, updates install by themselves
+while the app is closed; an install from before 1.7 turns this on in Settings or with
+`localify update --auto on`. See [Updates](docs/README.md#updates).
 
 **Command line, macOS (Apple Silicon) or Linux (x86_64):**
 
