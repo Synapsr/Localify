@@ -351,7 +351,7 @@ viewer: app or CLI ─▶ daemon ══ Noise ══▶ relay ══ Noise ═�
 
 A target shares nothing until its person turns on `share`, and accepts no start, stop or
 restart until they turn on `control`. The contract is in
-[remote-machines.md](remote-machines.md), and the decisions in ADRs 0028 to 0033.
+[remote-machines.md](remote-machines.md), and the decisions in ADRs 0028 to 0033 and 0035.
 
 ## Summary
 

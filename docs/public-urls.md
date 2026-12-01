@@ -1,6 +1,6 @@
 # Public URLs
 
-The contract for public URLs and the paid Localify Cloud plan: what the cloud, the daemon, the CLI, the MCP server and the desktop app each do, and the messages between them. The decisions behind it are ADRs 0019 to 0027. The measurements that chose the transport are in `spikes/public-url/README.md` on the `feat/public-urls-spike` branch.
+The contract for public URLs and the paid Localify Cloud plan: what the cloud, the daemon, the CLI, the MCP server and the desktop app each do, and the messages between them. The decisions behind it are ADRs 0019 to 0027, and ADR 0036, which amends ADR 0026. The measurements that chose the transport are in `spikes/public-url/README.md` on the `feat/public-urls-spike` branch.
 
 ## What it does
 

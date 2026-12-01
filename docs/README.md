@@ -1,7 +1,7 @@
 # Localify user guide
 
 Localify gives the apps you run on your machine stable `https://<name>.localify` URLs
-with trusted HTTPS. It runs on macOS and Linux; the desktop app is macOS only. This guide covers installing it, running your apps through it, and what to
+with trusted HTTPS. It runs on macOS and Linux; the desktop app is macOS only, on Apple Silicon. This guide covers installing it, running your apps through it, and what to
 do when something goes wrong. Each feature with its own page is linked from here.
 
 ## Contents
@@ -594,6 +594,7 @@ for debug output. `localify <command> --help` lists the rest.
 | `localify uninstall [--force]` | Remove everything Localify set up |
 | `localify trust` | Trust HTTPS in browsers on this Mac |
 | `localify lan enable\|disable\|status` | Let other devices connect, or not |
+| `localify update [--status] [--auto on\|off]` / `update install` | Show what is installed and available, turn automatic updates on or off, or install now |
 | **Services** | |
 | `localify dev [service]` | Start a service; `--in-app`, `--detach`, `--replace`, `--env`, `--profile`, `--domain` |
 | `localify run [service]` | Run a project service with Localify's environment variables |

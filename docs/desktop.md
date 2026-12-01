@@ -265,7 +265,7 @@ pnpm desktop:publish-updater
 The simplest production hosting setup for Localify updates is:
 
 - one public R2 bucket, shared by updater artifacts and public DMG downloads
-- one custom domain such as `downloads.localify.app`
+- one custom domain such as `downloads.localify.dev`
 - the generated static updater files uploaded as plain objects
 
 Tauri only needs HTTPS access to:
@@ -282,7 +282,7 @@ The public website needs HTTPS access to:
 Cloudflare setup:
 
 1. Create or reuse the public R2 bucket, for example `localify-updates-prod`
-2. Connect a custom domain to that bucket, for example `downloads.localify.app`
+2. Connect a custom domain to that bucket, for example `downloads.localify.dev`
 3. Authenticate Wrangler locally with `pnpm dlx wrangler login`
 
 Add these values to `.env`:
